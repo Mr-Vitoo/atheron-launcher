@@ -1,6 +1,6 @@
 {
-    "maintenance":  true,
-    "maintenanceMessage":  "Server sedang dalam pemeliharaan untuk pembaruan \u0026 uji coba sistem. Silakan coba beberapa saat lagi.",
+    "maintenance":  false,
+    "maintenanceMessage":  "",
     "version":  "atheron-2",
     "url":  "https://www.mediafire.com/file/5isczgbykbnpqs6/files.zip/file",
     "size":  561524970,
