@@ -1,0 +1,11 @@
+{
+  "query": [
+    {
+      "name": "ATHERON Official Community",
+      "ip": "127.0.0.1",
+      "port": 7777,
+      "online": 0,
+      "maxplayers": 100
+    }
+  ]
+}
