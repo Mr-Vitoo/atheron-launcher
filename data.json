@@ -1,24 +1,24 @@
 {
-  "maintenance": false,
-  "maintenanceMessage": "",
-  "version": "atheron-2",
-  "url": "https://www.mediafire.com/file/5isczgbykbnpqs6/files.zip/file",
-  "size": 561524970,
-  "sha256": "65a479d455e6ff3e680900cb723dc38d07678b16a5d5ee5ec874fc5fd54a594a",
-  "sentinel": "SAMP/SAMP.ide",
-  "gpuUrls": {
-    "dxt": "",
-    "etc": "",
-    "pvr": ""
-  },
-  "gpuSizes": {
-    "dxt": 0,
-    "etc": 0,
-    "pvr": 0
-  },
-  "gpuSha256": {
-    "dxt": "",
-    "etc": "",
-    "pvr": ""
-  }
+    "maintenance":  true,
+    "maintenanceMessage":  "Server sedang dalam pemeliharaan untuk pembaruan \u0026 uji coba sistem. Silakan coba beberapa saat lagi.",
+    "version":  "atheron-2",
+    "url":  "https://www.mediafire.com/file/5isczgbykbnpqs6/files.zip/file",
+    "size":  561524970,
+    "sha256":  "65a479d455e6ff3e680900cb723dc38d07678b16a5d5ee5ec874fc5fd54a594a",
+    "sentinel":  "SAMP/SAMP.ide",
+    "gpuUrls":  {
+                    "dxt":  "",
+                    "etc":  "",
+                    "pvr":  ""
+                },
+    "gpuSizes":  {
+                     "dxt":  0,
+                     "etc":  0,
+                     "pvr":  0
+                 },
+    "gpuSha256":  {
+                      "dxt":  "",
+                      "etc":  "",
+                      "pvr":  ""
+                  }
 }
